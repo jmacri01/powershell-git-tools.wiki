@@ -4,7 +4,7 @@ Will automate checking out of the master branch and merging in of the child bran
 This will be a soft merge, meaning merge will have to be reviewed before checking in
 
 # QuickCheckout-GitBranch
-Allows for quickly checking out a git branch
+Allows for quickly checking out a git branch\n
 e.g. QuickCheckout-GitBranch.ps1 te
 Will search all remote branches for the search term, 'te', and check out a match.
 If there is more than one match you will choose which branch to check out.
